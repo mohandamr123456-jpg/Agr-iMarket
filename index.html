@@ -9,54 +9,28 @@
 </head>
 
 <body class="home-page">
+
     <header>
 
-     <h1>🌱 AgriMarket</h1>
+        <h1>🌱 AgriMarket</h1>
+        <nav class="site-navbar">
+            <button class="menu-button" onclick="toggleMenu()">
+                ☰
+            </button>
 
-    <nav class="navbar navbar-expand-lg navbar-dark">
+            <div id="siteMenu" class="site-menu">
 
-        <div class="container">  
-                <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#nav">
-
-              <span class="navbar-toggler-icon"></span>
-
-                </button>
-
-             <div class="collapse navbar-collapse" id="nav">
-
-              <ul class="navbar-nav ms-auto">
-
-                 <li class="nav-item">
-                     <a class="nav-link active" href="index.html">Home</a>
-                 </li>
-
-                 <li class="nav-item">
-                     <a class="nav-link" href="products.html">Products</a>
-                </li>
-
-                 <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                 </li>
-
-                 <li class="nav-item">
-                     <a class="nav-link" href="login.html">Login</a>
-                 </li>
-
-                <li class="nav-item">
-                     <a class="nav-link" href="register.html">Register</a>
-                 </li>
-
-                 </ul>
-
-                </div>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="#about">About</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
 
             </div>
 
         </nav>
 
     </header>
-
 
     <main>
         <section class="hero">
@@ -84,24 +58,27 @@
             <div class="hero-image">
 
                 <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
-                     alt="Green Farm">
+                    alt="Green Farm">
 
             </div>
 
         </section>
 
+        <!-- Categories -->
         <section class="categories">
 
             <h2 class="text-center">Shop By Category</h2>
 
-            <p class="text-center">Explore our agricultural categories.</p>
+            <p class="text-center">
+                Explore our agricultural categories.
+            </p>
 
             <div class="category-container">
 
                 <div class="category-card card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999"
-                         class="card-img-top" alt="Vegetables">
+                        class="card-img-top" alt="Vegetables">
 
                     <div class="card-body">
                         <h3 class="card-title">Vegetables</h3>
@@ -109,11 +86,10 @@
 
                 </div>
 
-
                 <div class="category-card card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b"
-                         class="card-img-top" alt="Fruits">
+                        class="card-img-top" alt="Fruits">
 
                     <div class="card-body">
                         <h3 class="card-title">Fruits</h3>
@@ -121,11 +97,10 @@
 
                 </div>
 
-
                 <div class="category-card card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b"
-                         class="card-img-top" alt="Grains">
+                        class="card-img-top" alt="Grains">
 
                     <div class="card-body">
                         <h3 class="card-title">Grains</h3>
@@ -136,19 +111,20 @@
             </div>
 
         </section>
-
         <section class="featured">
 
             <h2 class="text-center">Featured Products</h2>
 
-            <p class="text-center">Discover fresh products from our farmers.</p>
+            <p class="text-center">
+                Discover fresh products from our farmers.
+            </p>
 
             <div class="products">
 
                 <div class="product card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337"
-                         class="card-img-top" alt="Tomatoes">
+                        class="card-img-top" alt="Tomatoes">
 
                     <div class="card-body">
                         <h3 class="card-title">Tomatoes</h3>
@@ -156,11 +132,10 @@
 
                 </div>
 
-
                 <div class="product card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655"
-                         class="card-img-top" alt="Potatoes">
+                        class="card-img-top" alt="Potatoes">
 
                     <div class="card-body">
                         <h3 class="card-title">Potatoes</h3>
@@ -168,11 +143,10 @@
 
                 </div>
 
-
                 <div class="product card shadow-sm">
 
                     <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6"
-                         class="card-img-top" alt="Apples">
+                        class="card-img-top" alt="Apples">
 
                     <div class="card-body">
                         <h3 class="card-title">Apples</h3>
@@ -187,7 +161,6 @@
             </a>
 
         </section>
-
         <section id="about" class="about">
 
             <h2 class="text-center">About AgriMarket</h2>
@@ -200,7 +173,6 @@
             </p>
 
         </section>
-
         <section class="why-us">
 
             <h2 class="text-center">Why Choose AgriMarket?</h2>
@@ -219,7 +191,6 @@
 
                 </div>
 
-
                 <div class="why-card card shadow-sm">
 
                     <div class="card-body">
@@ -231,7 +202,6 @@
                     </div>
 
                 </div>
-
 
                 <div class="why-card card shadow-sm">
 
@@ -250,7 +220,6 @@
         </section>
 
     </main>
-
     <footer id="contact">
 
         <h2>🌱 AgriMarket</h2>
@@ -262,9 +231,26 @@
         <p>All Rights Reserved <span id="year"></span></p>
 
     </footer>
-
     <script>
+
+        function toggleMenu() {
+
+            var menu = document.getElementById("siteMenu");
+
+            if (menu.style.display == "block") {
+
+                menu.style.display = "none";
+
+            } else {
+
+                menu.style.display = "block";
+
+            }
+
+        }
+
         document.getElementById("year").innerHTML = new Date().getFullYear();
+
     </script>
 
 </body>
